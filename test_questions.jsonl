@@ -1,0 +1,79 @@
+{"question": "Darf ich Telemedizin anbieten?", "expected": ["rv_ergo_p7a_a1"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Innerhalb welcher Frist muss mit der Behandlung nach Ausstellung der Verordnung begonnen werden?", "expected": ["rv_ergo_p6_a3"], "type": "wortnah", "doc": "vertrag"}
+{"question": "Der Arzt hat dringlich auf das Rezept geschrieben – wie schnell muss ich anfangen?", "expected": ["rv_ergo_p6_a4"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Mein Patient wurde gerade aus dem Krankenhaus entlassen. Bis wann muss die Therapie starten?", "expected": ["rv_ergo_p6_a5", "rv_ergo_p7_a4"], "type": "mehrere_absaetze", "doc": "vertrag"}
+{"question": "Was passiert, wenn ein Patient drei Wochen in den Urlaub fährt und die Behandlung pausiert?", "expected": ["rv_ergo_p7_a3a"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Darf eine Pflegekraft im Heim für den Patienten unterschreiben?", "expected": ["rv_ergo_p5_a2"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Kann ich als Therapeutin selbst für den Patienten unterschreiben, wenn er es nicht kann?", "expected": ["rv_ergo_p5_a3"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Wer muss die Behandlung bei Kindern unter 10 Jahren bestätigen?", "expected": ["rv_ergo_p5_a4"], "type": "wortnah", "doc": "vertrag"}
+{"question": "Ab welchem Alter müssen Patienten Zuzahlung zahlen?", "expected": ["rv_ergo_p8_a2"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Wann ist die Zuzahlung fällig und was mache ich, wenn der Patient nicht zahlt?", "expected": ["rv_ergo_p8_a3"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Darf ich von Kassenpatienten zusätzlich Geld für die Behandlung verlangen?", "expected": ["rv_ergo_p8_a5", "rv_ergo_p20_a2"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Bis zu welcher Entfernung von meiner Praxis muss ich Hausbesuche machen?", "expected": ["rv_ergo_p4_a1"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Muss der erste Termin in der Praxis stattfinden oder geht der auch per Video?", "expected": ["rv_ergo_p7a_a5"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Welcher Anteil meiner Behandlungen darf per Video stattfinden?", "expected": ["rv_ergo_p7a_a1"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Was versteht der Vertrag unter telemedizinischen Leistungen?", "expected": ["rv_ergo_def_telemedizinische_leistungen"], "type": "definition", "doc": "vertrag"}
+{"question": "Zählen Psychotherapeuten zu den Verordnenden?", "expected": ["rv_ergo_def_verordnende_r"], "type": "definition", "doc": "vertrag"}
+{"question": "Was ist mit der fachlichen Leitung einer Praxis gemeint?", "expected": ["rv_ergo_def_fachliche_leitung"], "type": "definition", "doc": "vertrag"}
+{"question": "Wie lange muss ich die Therapiedokumentation aufbewahren?", "expected": ["rv_ergo_p3_a11"], "type": "wortnah", "doc": "vertrag"}
+{"question": "Dürfen Praktikanten oder Studierende bei mir Patienten behandeln?", "expected": ["rv_ergo_p3_a4a"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Muss ich neue Mitarbeiter irgendwo melden?", "expected": ["rv_ergo_p3_a4"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Wie viele Stunden pro Woche muss meine Praxis für Kassenpatienten geöffnet sein?", "expected": ["rv_ergo_p12_a1"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Wie lange habe ich Zeit, eine Rechnung bei der Krankenkasse einzureichen?", "expected": ["rv_ergo_p18_a5"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Wann muss die Krankenkasse meine Rechnung bezahlen?", "expected": ["rv_ergo_p18_a12"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Was passiert, wenn ich nur auf Papier abrechne?", "expected": ["rv_ergo_p18_a3"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Darf ich einen Patienten ablehnen?", "expected": ["rv_ergo_p3_a6"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Darf ich mit Ärzten zusammenarbeiten, damit sie mir Patienten schicken?", "expected": ["rv_ergo_p9_a4", "rv_ergo_p3_a8"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Was passiert mit meiner Zulassung, wenn ich länger krank bin?", "expected": ["rv_ergo_p11_a8", "rv_ergo_p11_a9"], "type": "mehrere_absaetze", "doc": "vertrag"}
+{"question": "Muss meine Praxis barrierefrei sein?", "expected": ["rv_ergo_p13_a1"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Darf ich einen Patienten parallel mit zwei Verordnungen für dieselbe Diagnose behandeln?", "expected": ["rv_ergo_p3_a7", "rv_ergo_p7_a5"], "type": "mehrere_absaetze", "doc": "vertrag"}
+{"question": "Was regelt § 6 Absatz 3?", "expected": ["rv_ergo_p6_a3"], "type": "paragraph_verweis", "doc": "vertrag"}
+{"question": "Ab wann gilt der Vertrag und wie kann er gekündigt werden?", "expected": ["rv_ergo_p21_a1"], "type": "wortnah", "doc": "vertrag"}
+{"question": "Wie hoch ist die Vergütung für eine Einheit Hirnleistungstraining?", "expected": [], "type": "nicht_beantwortbar", "note": "Preise stehen in Anlage 2, die nicht gechunkt ist", "doc": "vertrag"}
+{"question": "Wie lange dauert eine Behandlungseinheit in Minuten bei Hirnleistungstraining?", "expected": ["rv_ergo_anl1_t2_z3_zeiten"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Wie viele Urlaubstage stehen angestellten Ergotherapeuten zu?", "expected": [], "type": "nicht_beantwortbar", "doc": "vertrag"}
+{"question": "Darf ich in meiner Praxis einen Therapiehund einsetzen?", "expected": [], "type": "nicht_beantwortbar", "doc": "vertrag"}
+{"question": "Wann muss die Zuzahlung gezahlt werden?", "expected": ["rv_ergo_p8_a3"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Welches Gesetz ist Grundlage für den Datenschutz?", "expected": ["rv_ergo_p10"], "type": "wortnah", "doc": "vertrag"}
+{"question": "Muss meine Praxis barrierefrei sein?", "expected": ["rv_ergo_p13_a1"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Wie lange dauert es, bis ich Geld von den Krankenkassen bekomme, nachdem ich eine Verordnung abgerechnet und verschickt habe?", "expected": ["rv_ergo_p18_a12"], "type": "alltagssprache", "doc": "vertrag"}
+{"question": "Wie lange dauert eine motorisch-funktionelle Einzelbehandlung?", "expected": ["rv_ergo_anl1_t2_z1_zeiten"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Wie viel reine Therapiezeit hat eine psychisch-funktionelle Gruppenbehandlung?", "expected": ["rv_ergo_anl1_t2_z4_zeiten"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Wie viel Zeit habe ich beim Hirnleistungstraining für Vor- und Nachbereitung?", "expected": ["rv_ergo_anl1_t2_z3_zeiten"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Welche Positionsnummer hat die sensomotorisch-perzeptive Einzelbehandlung?", "expected": ["rv_ergo_anl1_t2_z2_zeiten"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Darf ich zwei Patienten gleichzeitig behandeln?", "expected": ["rv_ergo_anl1_t1_z6_parallelbehandlung"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Der Arzt hat Einzeltherapie verordnet, ich würde den Patienten aber gern in eine Gruppe nehmen. Geht das?", "expected": ["rv_ergo_anl1_t1_z6_gruppentherapie"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Muss vor einer Gruppentherapie immer erst eine Einzelbehandlung stattfinden?", "expected": ["rv_ergo_anl1_t2_z1_def", "rv_ergo_anl1_t2_z2_def", "rv_ergo_anl1_t2_z3_def", "rv_ergo_anl1_t2_z4_def"], "type": "mehrere_absaetze", "doc": "anlage1"}
+{"question": "Kann ich Wärme- oder Kälteanwendungen zusätzlich zu einer psychisch-funktionellen Behandlung abrechnen?", "expected": ["rv_ergo_anl1_t2_z5"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Wann muss ich für eine Schiene einen Kostenvoranschlag bei der Krankenkasse einreichen?", "expected": ["rv_ergo_anl1_t2_z6_bes"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Braucht eine ergotherapeutische Schiene eine eigene Verordnung?", "expected": ["rv_ergo_anl1_t2_z6_bes"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Mein Patient wechselt zu mir aus einer anderen Praxis. Darf ich die Bedarfsanalyse nochmal abrechnen?", "expected": ["rv_ergo_anl1_t2_z7"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Wie oft darf die Beratung zur Integration in das häusliche und soziale Umfeld erbracht werden?", "expected": ["rv_ergo_anl1_t2_z8_bes"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Kann ich die Position 59932 abrechnen, wenn ein Hausbesuch verordnet wurde?", "expected": ["rv_ergo_anl1_t2_z8_bes"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Was muss ich in der Verlaufsdokumentation festhalten?", "expected": ["rv_ergo_anl1_t1_z3"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Wann muss ich dem Arzt einen Therapiebericht schreiben?", "expected": ["rv_ergo_anl1_t1_z4"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Bei welchen Diagnosegruppen kommt ein Hirnleistungstraining in Frage?", "expected": ["rv_ergo_anl1_t2_z3_ind"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Gehört Spiegeltherapie zur sensomotorisch-perzeptiven Behandlung?", "expected": ["rv_ergo_anl1_t2_z2_leist"], "type": "alltagssprache", "doc": "anlage1"}
+{"question": "Welche Therapieziele hat die motorisch-funktionelle Behandlung auf Aktivitäts- und Teilhabeebene?", "expected": ["rv_ergo_anl1_t2_z1_ziele"], "type": "wortnah", "doc": "anlage1"}
+{"question": "Was regelt Anlage 1 Teil 1 Ziffer 5?", "expected": ["rv_ergo_anl1_t1_z5"], "type": "paragraph_verweis", "doc": "anlage1"}
+{"question": "Wie hoch ist die Kostenvoranschlagsgrenze für ergotherapeutische Schienen in Euro?", "expected": [], "type": "nicht_beantwortbar", "doc": "anlage1", "note": "Anlage 1 verweist auf die Vergütungsvereinbarung (Anlage 2), die nicht gechunkt ist"}
+{"question": "Darf ich die Therapiefrequenz auf der Verordnung selbst ändern?", "expected": ["rv_ergo_anl3_z5_i"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Auf der Verordnung fehlt die Diagnose. Darf ich trotzdem mit der Behandlung beginnen?", "expected": ["rv_ergo_anl3_z4_a2", "rv_ergo_anl3_z5_k"], "type": "mehrere_absaetze", "doc": "anlage3"}
+{"question": "Die Krankenkasse hat meine Verordnung wegen fehlender Angaben abgesetzt. Was kann ich tun?", "expected": ["rv_ergo_anl3_z4_a9"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Innerhalb welcher Frist muss eine von der Krankenkasse abgesetzte Verordnung korrigiert eingereicht werden?", "expected": ["rv_ergo_anl3_z4_a9"], "type": "wortnah", "doc": "anlage3"}
+{"question": "Kann der Arzt eine Korrektur der Verordnung auch per Fax schicken?", "expected": ["rv_ergo_anl3_z4_a6"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Welche Angaben auf der Verordnung können nach Einreichung zur Abrechnung nicht mehr korrigiert werden?", "expected": ["rv_ergo_anl3_z4_a8"], "type": "wortnah", "doc": "anlage3"}
+{"question": "Was muss ich beachten, wenn ich als Therapeutin selbst etwas auf dem Rezept ergänze?", "expected": ["rv_ergo_anl3_z4_a7"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Darf ich die Leitsymptomatik auf der Verordnung selbst nachtragen?", "expected": ["rv_ergo_anl3_z5_l"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Was passiert, wenn der Arzt mehr Behandlungseinheiten verordnet hat als erlaubt?", "expected": ["rv_ergo_anl3_z5_f"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Der Patient hat die Behandlung vorzeitig abgebrochen. Muss ich das auf der Verordnung vermerken?", "expected": ["rv_ergo_anl3_z5_q"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Ist der Zuzahlungsstatus auf der Verordnung für mich verbindlich?", "expected": ["rv_ergo_anl3_z5_a1"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Darf ich Hausbesuche abrechnen, wenn auf der Verordnung bei Hausbesuch nichts angekreuzt ist?", "expected": ["rv_ergo_anl3_z5_c"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Der Arzt möchte nachträglich einen Therapiebericht. Darf ich das Kreuz auf der Verordnung selbst setzen?", "expected": ["rv_ergo_anl3_z5_d"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Wie dokumentiere ich einen Wechsel von Gruppen- auf Einzeltherapie?", "expected": ["rv_ergo_anl3_z5_g"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Wie viele verschiedene vorrangige Heilmittel dürfen auf einer Verordnung stehen?", "expected": ["rv_ergo_anl3_z5_g"], "type": "wortnah", "doc": "anlage3"}
+{"question": "Welches ergänzende Heilmittel gibt es in der Ergotherapie?", "expected": ["rv_ergo_anl3_z5_g2"], "type": "wortnah", "doc": "anlage3"}
+{"question": "Muss auf der Verordnung ein Therapieziel angegeben sein?", "expected": ["rv_ergo_anl3_z5_m"], "type": "alltagssprache", "doc": "anlage3"}
+{"question": "Was ist mit einer konditionalen Pflichtangabe gemeint?", "expected": ["rv_ergo_anl3_z5_einleitung"], "type": "definition", "doc": "anlage3"}
+{"question": "Was regelt Anlage 3 Ziffer 4 Absatz 3?", "expected": ["rv_ergo_anl3_z4_a3"], "type": "paragraph_verweis", "doc": "anlage3"}
+{"question": "Wie viele Behandlungseinheiten darf der Arzt bei der Diagnosegruppe EN1 höchstens verordnen?", "expected": [], "type": "nicht_beantwortbar", "doc": "anlage3", "note": "Höchstmengen stehen im Heilmittelkatalog der HeilM-RL, der nicht gechunkt ist"}

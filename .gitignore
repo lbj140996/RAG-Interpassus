@@ -1,4 +1,28 @@
+# Python
 .venv/
+venv/
 __pycache__/
+*.py[cod]
+
+# Zugangsdaten (API-Key gehört nie ins Repository)
 .env
+.env.*
+
+# Erzeugt, jederzeit neu berechenbar mit: python -m rag.embeddings
 data/embeddings.npy
+
+# Logs und Datenbanken mit echten Fragen der Therapeuten (Datenschutz)
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Editor und Betriebssystem
+.vscode/
+.idea/
+.ipynb_checkpoints/
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*

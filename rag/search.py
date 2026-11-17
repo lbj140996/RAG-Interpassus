@@ -1,8 +1,7 @@
-import json
-import numpy as np 
+import numpy as np
 from sentence_transformers import SentenceTransformer
-from embeddings import load_index, embed
-from embeddings import EMB_PATH, MODEL_NAME
+
+from .embeddings import load_index, embed, MODEL_NAME
 
 class Searcher:
     def __init__(self):

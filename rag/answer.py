@@ -1,11 +1,11 @@
-import json
-from search import Searcher, unpack
+import sys
+
 from google import genai
 from google.genai import types
-from pathlib import Path
 
-QUESTIONS_PATH = Path("C:/Users/interpassus/RAG/test_questions.jsonl")
-K_RETRIEVALS = 7
+from .config import GEMINI_MODEL, K_RETRIEVALS
+from .search import Searcher, unpack
+
 searcher = Searcher()
 
 SYSTEM_INSTRUCTIONS ="""Du bist ein Assistent für Ergotherapie-Praxen und beantwortest Fragen zum Rahmenvertrag Ergotherapie nach § 125 Abs. 1 SGB V (Lesefassung, Stand 16.03.2026).
@@ -36,7 +36,6 @@ Format
 - Letzte Zeile: „Quellen:" gefolgt von allen zitierten IDs, durch Kommas getrennt."""
 
 CONFIG = types.GenerateContentConfig(system_instruction=SYSTEM_INSTRUCTIONS)
-GEMINI_MODEL = "gemini-3.5-flash-lite"
 client = genai.Client()
 
 def retrieve_chunks(question, searcher, k=K_RETRIEVALS):
@@ -76,18 +75,11 @@ def answer(question, searcher, client, k=K_RETRIEVALS):
 
 
 if __name__ == "__main__":
-
-  test_questions = []
-
-  with open(QUESTIONS_PATH,"r",encoding = "utf-8") as f:
-    for line in f:
-      test_questions.append(json.loads(line))
-    
-  user_question = test_questions[2]["question"]
+  if len(sys.argv) < 2:
+    sys.exit('Aufruf: python -m rag.answer "Deine Frage"')
+  user_question = " ".join(sys.argv[1:])
 
   chunks, response = answer(user_question, searcher, client, K_RETRIEVALS)
-  print(chunks)
+  print("Gefundene Chunks:", ", ".join(c["chunk_id"] for c in chunks))
+  print()
   print(response)
-  
-  
- 

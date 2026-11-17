@@ -1,34 +1,9 @@
-"""End-to-end-Evaluation des RAG-Prototyps.
-
-Ablauf:
-1. Antworten erzeugen und in ANSWERS_PATH speichern - nur für Fragen, zu denen
-   noch keine Antwort gespeichert ist (oder alle mit --regenerate) -> spart API-Aufrufe.
-2. Automatische Prüfungen, getrennt nach Dokument (Feld "doc" in den Testfragen:
-   "vertrag" = Rahmenvertrag, "anlage1" = Anlage 1 Leistungsbeschreibung,
-   "anlage3" = Anlage 3 Verordnungsangaben und Abrechnung; siehe DOCS).
-   Typ und erwartete IDs kommen immer aus QUESTIONS_PATH, nicht aus den
-   gespeicherten Antworten - geänderte Labels wirken also ohne Neugenerierung.
-   - Retrieval: Ist mindestens eine erwartete ID unter den gefundenen Chunks? (Recall@k)
-   - Gültige Zitate: Sind alle zitierten IDs unter den gefundenen? Sonst erfunden.
-   - Format: Endet die Antwort mit einer Zeile "Quellen: ..."?
-   - Ablehnung: Lehnt das Modell unbeantwortbare Fragen ab - und nur diese?
-   - Richtige Quelle: Zitiert das Modell die erwarteten IDs?
-3. Auffällige Fragen ausgeben -> diese von Hand lesen (Fristen, Zahlen, Bedingungen).
-
-Aufruf:
-    python eval.py               # nutzt gespeicherte Antworten, falls vorhanden
-    python eval.py --regenerate  # erzeugt alle Antworten neu (API-Aufrufe!)
-    python eval.py --doc anlage1 # nur Fragen zu Anlage 1 auswerten
-"""
-
 import argparse
 import json
 import re
 import time
-from pathlib import Path
 
-ANSWERS_PATH = Path("C:/Users/interpassus/RAG/test_answers.jsonl")
-QUESTIONS_PATH = Path("C:/Users/interpassus/RAG/test_questions.jsonl")
+from rag.config import ANSWERS_PATH, QUESTIONS_PATH
 SOURCES_PATTERN = re.compile(r"rv_ergo_[a-z0-9_]+")
 REFUSAL = "Dazu enthalten die vorliegenden Auszüge des Rahmenvertrags keine Angaben."
 UNANSWERABLE = "nicht_beantwortbar"
@@ -87,7 +62,7 @@ def generate_answers(questions, path, regenerate=False, doc=None):
 
     # Erst hier importieren: answer.py lädt beim Import das Embedding-Modell und
     # den Gemini-Client. Für reine Auswertung gespeicherter Antworten unnötig.
-    from answer import answer, searcher, client, K_RETRIEVALS, GEMINI_MODEL
+    from rag.answer import answer, searcher, client, K_RETRIEVALS, GEMINI_MODEL
 
     print(f"Erzeuge {len(todo)} Antwort(en) ...")
     for i, q in enumerate(todo, start=1):

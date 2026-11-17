@@ -1,3 +1,10 @@
+"""Zerlegt Rahmenvertrag, Anlage 1 und Anlage 3 in Chunks.
+
+Aufruf (aus dem Projektordner):
+    python -m chunking.chunk_rahmenvertrag            # schreibt nach data/
+    python -m chunking.chunk_rahmenvertrag <ordner>   # schreibt in anderen Ordner (zum Vergleichen)
+Danach Embeddings neu erzeugen: python -m rag.embeddings
+"""
 import json
 import re
 import sys
@@ -5,8 +12,10 @@ from pathlib import Path
 
 import pymupdf4llm
 
-PDF_PATH = Path("C:/Users/interpassus/RAG/assets/20260316_Ergotherapie_125_Absatz_1_SGB_V_Vertrag_final.pdf")
-OUT_DIR = Path(sys.argv[2] if len(sys.argv) > 2 else ".")
+from rag.config import ASSETS_DIR, DATA_DIR
+
+PDF_PATH = ASSETS_DIR / "20260316_Ergotherapie_125_Absatz_1_SGB_V_Vertrag_final.pdf"
+OUT_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else DATA_DIR
 
 DOC_META = {
     "source": PDF_PATH.name,

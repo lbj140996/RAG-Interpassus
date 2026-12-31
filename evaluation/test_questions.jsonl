@@ -76,4 +76,44 @@
 {"question": "Muss auf der Verordnung ein Therapieziel angegeben sein?", "expected": ["rv_ergo_anl3_z5_m"], "type": "alltagssprache", "doc": "anlage3"}
 {"question": "Was ist mit einer konditionalen Pflichtangabe gemeint?", "expected": ["rv_ergo_anl3_z5_einleitung"], "type": "definition", "doc": "anlage3"}
 {"question": "Was regelt Anlage 3 Ziffer 4 Absatz 3?", "expected": ["rv_ergo_anl3_z4_a3"], "type": "paragraph_verweis", "doc": "anlage3"}
-{"question": "Wie viele Behandlungseinheiten darf der Arzt bei der Diagnosegruppe EN1 höchstens verordnen?", "expected": [], "type": "nicht_beantwortbar", "doc": "anlage3", "note": "Höchstmengen stehen im Heilmittelkatalog der HeilM-RL, der nicht gechunkt ist"}
+{"question": "Wie viele Behandlungseinheiten darf der Arzt bei der Diagnosegruppe EN1 höchstens verordnen?", "expected": ["hmrl_kat_en1"], "type": "wortnah", "doc": "heilmrl"}
+{"question": "Wie viele Einheiten darf eine Verordnung bei der Diagnosegruppe PS2 höchstens umfassen?", "expected": ["hmrl_kat_ps2"], "type": "wortnah", "doc": "heilmrl"}
+{"question": "Mein Klient hat eine Depression – wie viele Einheiten kann der Arzt auf ein Rezept schreiben?", "expected": ["hmrl_kat_ps3"], "type": "alltagssprache", "doc": "heilmrl"}
+{"question": "Welche Heilmittel kann der Arzt bei ADHS verordnen?", "expected": ["hmrl_kat_ps1"], "type": "alltagssprache", "doc": "heilmrl"}
+{"question": "Darf bei einer Angststörung Hirnleistungstraining verordnet werden?", "expected": ["hmrl_kat_ps2"], "type": "alltagssprache", "doc": "heilmrl"}
+{"question": "Was ist ein Verordnungsfall und wann beginnt ein neuer?", "expected": ["hmrl_p7_a1"], "type": "definition", "doc": "heilmrl"}
+{"question": "Was bedeutet orientierende Behandlungsmenge?", "expected": ["hmrl_p7_a2"], "type": "definition", "doc": "heilmrl"}
+{"question": "Die 40 Einheiten bei meiner Klientin mit Schizophrenie sind aufgebraucht, sie braucht aber weiter Therapie. Darf der Arzt noch mehr verordnen?", "expected": ["hmrl_p7_a4"], "type": "alltagssprache", "doc": "heilmrl"}
+{"question": "Welche Angaben darf der Arzt bei einer Blankoverordnung weglassen?", "expected": ["hmrl_p13a", "blk_anl3_z1_a1a_1c"], "type": "wortnah", "doc": "heilmrl", "note": "Regel steht in HeilM-RL und Blanko-Vertrag; beide Belege zählen"}
+{"question": "Wie lange ist eine Blankoverordnung gültig?", "expected": ["hmrl_p13a", "blk_p2_a2"], "type": "alltagssprache", "doc": "heilmrl", "note": "Regel steht in HeilM-RL und Blanko-Vertrag; beide Belege zählen"}
+{"question": "Darf eine Psychotherapeutin Ergotherapie verordnen?", "expected": ["hmrl_p35", "hmrl_p1_a1", "rv_ergo_def_verordnende_r"], "type": "mehrere_absaetze", "doc": "heilmrl", "note": "Regel steht in HeilM-RL und Rahmenvertrag; beide Belege zählen"}
+{"question": "Unter welchen Voraussetzungen darf ein Hausbesuch verordnet werden?", "expected": ["hmrl_p11"], "type": "wortnah", "doc": "heilmrl"}
+{"question": "Kann ich ein Kind in seiner Schule behandeln, obwohl kein Hausbesuch verordnet ist?", "expected": ["hmrl_p11"], "type": "alltagssprache", "doc": "heilmrl"}
+{"question": "Muss ich mich an die Frequenz halten, die auf dem Rezept steht?", "expected": ["hmrl_p16_a3", "rv_ergo_anl3_z5_i"], "type": "alltagssprache", "doc": "heilmrl", "note": "Regel steht in HeilM-RL und Rahmenvertrag; beide Belege zählen"}
+{"question": "Was regelt § 16b der Heilmittel-Richtlinie?", "expected": ["hmrl_p16b"], "type": "paragraph_verweis", "doc": "heilmrl"}
+{"question": "Die Klinik hat bei der Entlassung Ergotherapie verordnet. Bis wann muss die Behandlung abgeschlossen sein?", "expected": ["hmrl_p16a_a3", "rv_ergo_p7_a4"], "type": "alltagssprache", "doc": "heilmrl", "note": "Regel steht in HeilM-RL und Rahmenvertrag; beide Belege zählen"}
+{"question": "Hat ein Kind mit frühkindlichem Autismus automatisch einen langfristigen Heilmittelbedarf?", "expected": ["hmrl_anl2_entwicklungsstoerungen", "hmrl_p8_a2"], "type": "mehrere_absaetze", "doc": "heilmrl"}
+{"question": "Muss langfristiger Heilmittelbedarf bei der Krankenkasse beantragt werden?", "expected": ["hmrl_p8_a2", "hmrl_p8_a3"], "type": "mehrere_absaetze", "doc": "heilmrl"}
+{"question": "Kann Musiktherapie als Heilmittel verordnet werden?", "expected": ["hmrl_anl1"], "type": "alltagssprache", "doc": "heilmrl"}
+{"question": "Darf der Arzt statt Leitsymptomatik a), b) oder c) eine eigene Leitsymptomatik aufschreiben?", "expected": ["hmrl_p13_a2", "rv_ergo_anl3_z5_l"], "type": "alltagssprache", "doc": "heilmrl", "note": "Regel steht in HeilM-RL und Rahmenvertrag; beide Belege zählen"}
+{"question": "Welche Therapiefrequenz empfiehlt der Heilmittelkatalog bei der Diagnosegruppe SB1?", "expected": [], "type": "nicht_beantwortbar", "doc": "heilmrl", "note": "SB-Diagnosegruppen sind nicht gechunkt (nur EN und PS)"}
+{"question": "Für welche Diagnosegruppen gibt es in der Ergotherapie die Blankoverordnung?", "expected": ["blk_anl1_indikationen"], "type": "wortnah", "doc": "blanko"}
+{"question": "Kann der Arzt für meinen Klienten mit ADHS eine Blankoverordnung ausstellen?", "expected": ["blk_anl1_indikationen", "blk_anl3_z1_a5"], "type": "alltagssprache", "doc": "blanko", "note": "Falle: PS1 ist nicht blankofähig"}
+{"question": "Mein Klient mit Depression hat eine Blankoverordnung bekommen. Wie lange ist sie gültig?", "expected": ["blk_p2_a2", "hmrl_p13a"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Bei einer Blankoverordnung pausiert die Behandlung drei Wochen wegen Urlaub. Verliert das Rezept seine Gültigkeit?", "expected": ["blk_p2_a6"], "type": "alltagssprache", "doc": "blanko", "note": "Falle: bei normalen Verordnungen gilt die 14-Tage-Regel"}
+{"question": "Wie lange darf ein Behandlungstermin bei einer Blankoverordnung dauern?", "expected": ["blk_def", "blk_anl1_regelungen"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Ab wie vielen Zeitintervallen gibt es bei der Diagnosegruppe PS3 einen Vergütungsabschlag?", "expected": ["blk_anl1_ampel_grenzwerte"], "type": "wortnah", "doc": "blanko"}
+{"question": "Was bedeutet die gelbe Phase im Ampelsystem?", "expected": ["blk_anl1_ampel_phasen"], "type": "definition", "doc": "blanko"}
+{"question": "Gilt das Ampelsystem auch für Klienten mit langfristigem Heilmittelbedarf?", "expected": ["blk_anl1_ampel_grenzwerte"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Woran erkenne ich, dass ein Rezept eine Blankoverordnung ist?", "expected": ["blk_anl3_z1_a2", "blk_anl3_z1_a1a_1c", "blk_anl3_z2_g1"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Auf dem Rezept fehlt das Wort BLANKOVERORDNUNG, es steht aber auch kein Heilmittel drauf. Was muss ich tun?", "expected": ["blk_anl3_z1_a4"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Der Arzt hat auf die Blankoverordnung trotzdem 10 Einheiten geschrieben. Muss ich mich daran halten?", "expected": ["blk_anl3_z1_a2"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Kann die Klinik bei der Entlassung eine Blankoverordnung ausstellen?", "expected": ["blk_p1_a5"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Darf ich bei einer Blankoverordnung einen Hausbesuch machen, wenn keiner verordnet ist?", "expected": ["blk_p2_a9"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Was muss ich bei einer Blankoverordnung auf der Rückseite der Verordnung eintragen?", "expected": ["blk_anl3_z2_o", "blk_p2_a10"], "type": "mehrere_absaetze", "doc": "blanko"}
+{"question": "Welches Kennzeichen muss bei der Abrechnung einer Blankoverordnung angegeben werden?", "expected": ["blk_p9"], "type": "wortnah", "doc": "blanko"}
+{"question": "Muss ich Klienten bei einer Blankoverordnung über die Zuzahlung informieren?", "expected": ["blk_p3"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Darf ich bei einer Blankoverordnung an einem Termin psychisch-funktionelle Behandlung und Hirnleistungstraining kombinieren?", "expected": ["blk_anl1_regelungen"], "type": "alltagssprache", "doc": "blanko", "note": "Falle: bei normalen Verordnungen gilt § 12 Abs. 8 HeilM-RL"}
+{"question": "Wann muss ich dem Arzt bei einer Blankoverordnung einen Therapiebericht schicken?", "expected": ["blk_p10"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Darf ich parallel zu einer Blankoverordnung eine normale Verordnung zur selben Diagnose behandeln?", "expected": ["blk_p2_a4"], "type": "alltagssprache", "doc": "blanko"}
+{"question": "Wie viel Euro bekomme ich für ein Zeitintervall bei einer Blankoverordnung?", "expected": [], "type": "nicht_beantwortbar", "doc": "blanko", "note": "Vergütung (Anlage 2 des Blanko-Vertrags) ist bewusst nicht aufgenommen"}

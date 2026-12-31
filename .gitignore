@@ -8,7 +8,8 @@ __pycache__/
 .env
 .env.*
 
-# Erzeugt, jederzeit neu berechenbar mit: python -m rag.embeddings
+# Alter bge-m3-Index (nicht mehr verwendet). Der Gemini-Index data/embeddings_<modell>.npz
+# wird versioniert, weil das Neuerzeugen API-Kontingent kostet.
 data/embeddings.npy
 
 # Logs und Datenbanken mit echten Fragen der Therapeuten (Datenschutz)

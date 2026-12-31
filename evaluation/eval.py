@@ -3,15 +3,21 @@ import json
 import re
 import time
 
-from rag.config import ANSWERS_PATH, QUESTIONS_PATH
-SOURCES_PATTERN = re.compile(r"rv_ergo_[a-z0-9_]+")
-REFUSAL = "Dazu enthalten die vorliegenden Auszüge des Rahmenvertrags keine Angaben."
+from rag.config import ANSWERS_PATH, QUESTIONS_PATH, REFUSAL
+SOURCES_PATTERN = re.compile(r"(?:rv_ergo|hmrl|blk)_[a-z0-9_]+")
+# Frühere Ablehnungsformeln; ältere gespeicherte Antworten enthalten sie noch
+LEGACY_REFUSALS = [
+    "Dazu enthalten die vorliegenden Auszüge des Rahmenvertrags keine Angaben.",
+    "Dazu enthalten die vorliegenden Auszüge aus Heilmittel-Richtlinie und Rahmenvertrag keine Angaben.",
+]
 UNANSWERABLE = "nicht_beantwortbar"
 MAX_RETRIES = 3
 DOCS = {
     "vertrag": "Rahmenvertrag",
     "anlage1": "Anlage 1 – Leistungsbeschreibung",
     "anlage3": "Anlage 3 – Verordnungsangaben und Abrechnung",
+    "heilmrl": "Heilmittel-Richtlinie",
+    "blanko": "Blanko-Vertrag",
 }
 ANLAGE_ID_PATTERN = re.compile(r"rv_ergo_anl(\d+)_")
 
@@ -43,6 +49,10 @@ def doc_of(q):
     if "doc" in q:
         return q["doc"]
     for chunk_id in q.get("expected", []):
+        if chunk_id.startswith("hmrl_"):
+            return "heilmrl"
+        if chunk_id.startswith("blk_"):
+            return "blanko"
         m = ANLAGE_ID_PATTERN.match(chunk_id)
         if m:
             return f"anlage{m.group(1)}"
@@ -63,6 +73,10 @@ def generate_answers(questions, path, regenerate=False, doc=None):
     # Erst hier importieren: answer.py lädt beim Import das Embedding-Modell und
     # den Gemini-Client. Für reine Auswertung gespeicherter Antworten unnötig.
     from rag.answer import answer, searcher, client, K_RETRIEVALS, GEMINI_MODEL
+    from rag.config import EMBEDDING_DIM, EMBEDDING_MODEL
+
+    # Fragen-Embeddings aus dem Cache (evaluation/question_embeddings_<modell>.npz) statt API-Aufrufen
+    searcher.preload_questions([q["question"] for q in todo])
 
     print(f"Erzeuge {len(todo)} Antwort(en) ...")
     for i, q in enumerate(todo, start=1):
@@ -77,6 +91,7 @@ def generate_answers(questions, path, regenerate=False, doc=None):
             "error": error,
             "model": GEMINI_MODEL,
             "k": K_RETRIEVALS,
+            "embedding": f"{EMBEDDING_MODEL}/{EMBEDDING_DIM}",
         }
         write_answers(questions, stored, path)  # bei Abbruch bleibt Bisheriges erhalten
 
@@ -139,10 +154,10 @@ def refusal_kind(response):
     # Das Modell hängt oft eine leere "Quellen:"-Zeile an (Konflikt im Prompt) -> ignorieren
     lines = [l for l in response.strip().splitlines() if normalize(l) not in ("", "Quellen:")]
     resp = normalize("\n".join(lines))
-    refusal = normalize(REFUSAL)
-    if resp == refusal or resp == refusal.rstrip("."):
+    refusals = [normalize(r).rstrip(".") for r in [REFUSAL, *LEGACY_REFUSALS]]
+    if resp.rstrip(".") in refusals:
         return "voll"
-    if refusal.rstrip(".") in resp:
+    if any(r in resp for r in refusals):
         return "teilweise"
     return None
 
@@ -218,7 +233,8 @@ def print_summary(answers, results, title):
     unanswerable = [r for r in ok if r["type"] == UNANSWERABLE]
 
     k = answers[0].get("k", "?")
-    print(f"\n===== {title}: {len(results)} Fragen ({answers[0].get('model', '?')}, k={k}) =====")
+    emb = answers[0].get("embedding", "bge-m3")  # ältere Läufe ohne Feld liefen mit bge-m3
+    print(f"\n===== {title}: {len(results)} Fragen ({answers[0].get('model', '?')}, k={k}, {emb}) =====")
     print("Retrieval (beantwortbare Fragen)")
     line(f"mind. eine erwartete ID in Top-{k}", *rate(answerable, "retrieval_hit"))
     line(f"alle erwarteten IDs in Top-{k}", *rate(answerable, "retrieval_all"))
@@ -249,8 +265,9 @@ def print_comparison(groups):
         ("Unbeantwortbare korrekt abgelehnt", "refusal_ok", True),
     ]
     names = [DOCS.get(d, d).split(" –")[0] for d in groups]
+    width = max(16, *(len(n) + 2 for n in names))
     print("\n===== Vergleich =====")
-    print(f"  {'':<38}" + "".join(f"{n:>16}" for n in names))
+    print(f"  {'':<38}" + "".join(f"{n:>{width}}" for n in names))
     for label, key, only_unanswerable in metrics:
         cells = []
         for results in groups.values():
@@ -258,7 +275,7 @@ def print_comparison(groups):
                       if not r["error"] and (r["type"] == UNANSWERABLE) == only_unanswerable]
             hits, total = rate(subset, key)
             cells.append(f"{hits}/{total} ({hits / total:.0%})" if total else "-")
-        print(f"  {label:<38}" + "".join(f"{c:>16}" for c in cells))
+        print(f"  {label:<38}" + "".join(f"{c:>{width}}" for c in cells))
 
 
 def print_flagged(answers, results, title, show_all=False):

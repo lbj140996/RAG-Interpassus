@@ -1,7 +1,8 @@
 # Direkt genutzte Pakete. Installation: pip install -r requirements.txt
 # Exakter, getesteter Stand aller Pakete inkl. Abhängigkeiten: requirements-lock.txt
 # (bei Problemen mit neueren Versionen: pip install -r requirements-lock.txt)
-google-genai==2.29.0           # Gemini-API (Antworten)
-sentence-transformers==6.1.0   # Embedding-Modell BAAI/bge-m3 (installiert auch torch)
+google-genai==2.29.0           # Gemini-API (Antworten und Embeddings)
 numpy==2.4.6                   # Vektorsuche
 pymupdf4llm==1.28.2            # PDF -> Text für die Chunker
+streamlit==1.67.0              # Frontend (app.py)
+spacy==3.8.18                  # PII-Prüfung; Modell separat: python -m spacy download de_core_news_lg

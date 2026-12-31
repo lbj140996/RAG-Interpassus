@@ -1,0 +1,17 @@
+# Streamlit-Einstellungen für den Testbetrieb im lokalen Netzwerk
+
+[server]
+# 0.0.0.0 = auf allen Netzwerkkarten erreichbar (nur lokales Netz, nicht Internet,
+# solange der Router keinen Port weiterleitet)
+address = "0.0.0.0"
+port = 8501
+# Kein Browser-Fenster automatisch öffnen
+headless = true
+# Keine Dateiüberwachung: Im Testbetrieb soll sich die App nicht bei Codeänderungen neu laden.
+# Außerdem durchsucht der Watcher sonst alle transformers-Module und füllt die Konsole
+# mit harmlosen "No module named 'torchvision'"-Meldungen.
+fileWatcherType = "none"
+
+[browser]
+# Streamlit sendet sonst Nutzungsstatistiken an Snowflake – im Gesundheitsbereich abschalten
+gatherUsageStats = false

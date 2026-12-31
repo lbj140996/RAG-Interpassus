@@ -1,10 +1,3 @@
-"""Zerlegt Rahmenvertrag, Anlage 1 und Anlage 3 in Chunks.
-
-Aufruf (aus dem Projektordner):
-    python -m chunking.chunk_rahmenvertrag            # schreibt nach data/
-    python -m chunking.chunk_rahmenvertrag <ordner>   # schreibt in anderen Ordner (zum Vergleichen)
-Danach Embeddings neu erzeugen: python -m rag.embeddings
-"""
 import json
 import re
 import sys
